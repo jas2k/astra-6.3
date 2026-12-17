@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+
+# Node
+node_modules/
+dist/
+
+# Afterlight: сборка и тяжёлые результаты рендера
+afterlight/build/
+afterlight/output/*.mp4
+afterlight/output/*.mov
+afterlight/output/*.zip

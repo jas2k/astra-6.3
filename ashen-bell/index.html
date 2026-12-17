@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121611">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <title>Пепельный звон • Собор Безмолвия</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="view" aria-label="Затопленный двор Собора Безмолвия"></canvas>
+  <div id="hud">
+    <div id="vitals">
+      <div id="medal"><div class="art i4"></div></div>
+      <div id="bars">
+        <div class="bar health"><i></i><b id="hp"></b></div>
+        <div class="bar spirit"><b id="mp"></b></div>
+        <div class="bar energy"><b id="sp"></b></div>
+      </div>
+    </div>
+    <div id="compass"><div id="scale"></div><div class="needle"></div><div id="bearing"></div></div>
+    <div id="mission">
+      <div class="region">Собор Безмолвия</div>
+      <div class="rule"></div>
+      <div id="objective"></div>
+    </div>
+    <div id="loadout">
+      <div id="slots">
+        <div class="slot chosen" id="vial"><div class="art i0"></div><b id="qty">3</b><kbd>R</kbd></div>
+        <div class="slot"><div class="art i1"></div><kbd>ЛКМ</kbd></div>
+        <div class="slot" id="bell"><div class="art i5"></div><kbd>Q</kbd></div>
+      </div>
+      <div id="itemName">Фляга зари</div>
+    </div>
+    <div id="bottomRight">
+      <button id="openMenu"><kbd>Esc</kbd> Меню</button>
+      <div id="wallet"><div class="art i3"></div><span id="ashes"></span></div>
+    </div>
+    <div id="targets"></div>
+    <div id="bossBox" hidden><div id="bossName"></div><div class="bar health"><b id="bossHp"></b></div></div>
+    <div id="prompt" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="legend" hidden></div>
+  </div>
+  <section id="modal" hidden><article id="menu"></article></section>
+  <section id="loader">
+    <div class="art i5"></div><h1>Пепельный звон</h1>
+    <div id="meter"><div></div></div><p id="status">Затопленный двор</p>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
